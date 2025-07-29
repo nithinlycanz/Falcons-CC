@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏏 Falcons Cricket Club Website
 
 A comprehensive cricket club management website built with React, TypeScript, and Tailwind CSS featuring IPL-style design and complete club management functionality.
@@ -254,3 +255,6 @@ For support and questions:
 ---
 
 **Built with ❤️ for Falcons Cricket Club**
+=======
+# Falcons-CC
+>>>>>>> 39a74751a9b53a2ab53995a4274f367e0859e7b4
