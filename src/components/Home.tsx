@@ -88,24 +88,20 @@ const Home: React.FC = () => {
               <Clock className="h-6 w-6 text-[#f4a261] mr-2" />
               <h3 className="text-lg font-semibold">Next Match: vs Thrissur Tigers</h3>
             </div>
-            <div className="grid grid-cols-4 gap-2 md:gap-4 text-center">
-              {Object.entries(timeLeft).map(([unit, value]) => (
-                <div key={unit} className="bg-[#f4a261]/10 rounded-lg p-2 md:p-3">
-                  <div className="text-xl md:text-2xl font-bold text-[#f4a261]">{value}</div>
-                  {/* Malayalam text only shows on desktop */}
-                  <div className="hidden md:block text-sm text-gray-300 capitalize">
-                  {unit === 'days' ? 'ദിവസം' : 
-                  unit === 'hours' ? 'മണിക്കൂർ' : 
-                  unit === 'minutes' ? 'മിനിറ്റ്' : 
-                'സെക്കൻഡ്'}
-                </div>
-              {/* Show simple unit initials on mobile */}
-          <div className="md:hidden text-xs text-gray-300 uppercase">
-        {unit.charAt(0)}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+            {Object.entries(timeLeft).map(([unit, value]) => (
+             <div key={unit} className="bg-[#f4a261]/10 rounded-lg p-3">
+              <div className="text-2xl font-bold text-[#f4a261]">{value}</div>
+               <div className="text-sm text-gray-300 capitalize leading-snug break-words">
+               {unit === 'days' ? 'ദിവസം' : 
+               unit === 'hours' ? 'മണിക്കൂർ' : 
+             unit === 'minutes' ? 'മിനിറ്റ്' : 
+         'സെക്കൻഡ്'}
       </div>
     </div>
   ))}
 </div>
+
           </div>
         </div>
       </div>
