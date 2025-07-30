@@ -3,8 +3,8 @@ import { Player, Match, Sponsor, Tournament, Team } from '../types';
 export const players: Player[] = [
   {
     id: '1',
-    name: 'Rajesh Kumar',
-    image: 'https://images.pexels.com/photos/1484168/pexels-photo-1484168.jpeg?auto=compress&cs=tinysrgb&w=400',
+    name: 'Shinas',
+    image: '',
     role: 'batsman',
     runs: 1247,
     wickets: 0,
@@ -15,8 +15,8 @@ export const players: Player[] = [
   },
   {
     id: '2',
-    name: 'Mohammed Hassan',
-    image: 'https://images.pexels.com/photos/1040881/pexels-photo-1040881.jpeg?auto=compress&cs=tinysrgb&w=400',
+    name: 'Sreeraj',
+    image: '',
     role: 'bowler',
     runs: 89,
     wickets: 31,
@@ -27,8 +27,8 @@ export const players: Player[] = [
   },
   {
     id: '3',
-    name: 'Arjun Patel',
-    image: 'https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=400',
+    name: 'Vijilal',
+    image: '',
     role: 'all-rounder',
     runs: 856,
     wickets: 18,
@@ -39,8 +39,8 @@ export const players: Player[] = [
   },
   {
     id: '4',
-    name: 'Vikram Singh',
-    image: 'https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=400',
+    name: 'Manesha',
+    image: '',
     role: 'batsman',
     runs: 1089,
     wickets: 2,
@@ -51,8 +51,8 @@ export const players: Player[] = [
   },
   {
     id: '5',
-    name: 'Suresh Raina',
-    image: 'https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=400',
+    name: 'Vyshak',
+    image: '',
     role: 'bowler',
     runs: 45,
     wickets: 28,
@@ -109,27 +109,27 @@ export const matches: Match[] = [
 export const sponsors: Sponsor[] = [
   {
     id: '1',
-    name: 'TechCorp Solutions',
+    name: 'Tech Solutions',
     logo: 'https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=400',
-    website: 'https://techcorp.com'
+    website: ''
   },
   {
     id: '2',
     name: 'Sports Arena',
     logo: 'https://images.pexels.com/photos/209728/pexels-photo-209728.jpeg?auto=compress&cs=tinysrgb&w=400',
-    website: 'https://sportsarena.com'
+    website: ''
   },
   {
     id: '3',
-    name: 'City Bank',
+    name: 'State Bank',
     logo: 'https://images.pexels.com/photos/210742/pexels-photo-210742.jpeg?auto=compress&cs=tinysrgb&w=400',
-    website: 'https://citybank.com'
+    website: ''
   },
   {
     id: '4',
     name: 'Energy Drinks Co',
     logo: 'https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg?auto=compress&cs=tinysrgb&w=400',
-    website: 'https://energydrinks.com'
+    website: ''
   }
 ];
 
