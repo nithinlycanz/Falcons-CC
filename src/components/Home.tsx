@@ -12,7 +12,7 @@ const Home: React.FC = () => {
 
   useEffect(() => {
     // Setting next match to a typical Kerala cricket tournament date
-    const targetDate = new Date('2025-01-15T15:00:00').getTime();
+    const targetDate = new Date('2025-08-15T15:00:00').getTime();
 
     const timer = setInterval(() => {
       const now = new Date().getTime();
@@ -35,19 +35,20 @@ const Home: React.FC = () => {
 
   // Updated with Indian cricket achievements
   const achievements = [
-    { icon: Trophy, title: 'Kerala Club Champions', year: '2023' },
-    { icon: Award, title: 'Best Batsman Award', year: '2023' },
-    { icon: Users, title: '50+ Local Players', year: '2024' }
+    { icon: Trophy, title: 'KCA D Division League Champions', year: '2024' },
+    { icon: Award, title: 'KCC Whiteball Tournament-Runners up', year: '2023' },
+    { icon: Trophy, title: 'Nanma Cup Champions', year: '2023' }
+    
   ];
 
   // Indian cricket team player images
   const teamMembers = [
-    { name: 'Rahul Menon', role: 'Batsman', image: 'https://images.unsplash.com/photo-1549060279-7e168fcee0c2?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80' },
-    { name: 'Vijay Kumar', role: 'Bowler', image: 'https://github.com/user-attachments/assets/66cef1ac-e203-4b4f-accb-c86381f25c71' },
-    { name: 'Suresh Nair', role: 'All-Rounder', image: 'https://images.unsplash.com/photo-1541532713592-79a0317b6b77?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80' },
-    { name: 'Arjun Pillai', role: 'Wicket Keeper', image: 'https://images.unsplash.com/photo-1542190891-2093d38760f2?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80' },
-    { name: 'Deepak Nambiar', role: 'Spin Bowler', image: 'https://images.unsplash.com/photo-1542103749-8ef59b94f47e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80' },
-    { name: 'Sanjay Krishnan', role: 'Captain', image: 'https://images.unsplash.com/photo-1542178243-bc20204b769f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80' }
+    { name: 'FALCONS FAMILY', role: '', image: 'https://github.com/user-attachments/assets/5252f32d-263e-44c4-8e33-8538588857b0' },
+    { name: 'Falcons Award- Season 2', role: 'Best Batter - SREERAJ CD', image: 'https://github.com/user-attachments/assets/8f4d9034-df77-4138-b02a-447289e42776' },
+    { name: 'Falcons Award- Season 2', role: 'Best Bowler - MANESHA', image: 'https://github.com/user-attachments/assets/b4377dc3-ca0d-4ffb-9a42-f10ed79c98e2' },
+    { name: 'Falcons Award- Season 2', role: 'MVP - MANESHA', image: 'https://github.com/user-attachments/assets/b4377dc3-ca0d-4ffb-9a42-f10ed79c98e2' },
+    { name: 'Falcons Award- Season 2', role: '', image: 'https://github.com/user-attachments/assets/7f5c2ebf-f099-41aa-81a7-06eab4271ad7' },
+    { name: 'Our Captain', role: '', image: 'https://github.com/user-attachments/assets/a4654f76-aca9-40b1-b05f-1eec9cf60621' }
   ];
 
   return (
@@ -71,10 +72,15 @@ const Home: React.FC = () => {
               className="h-20 w-20 mx-auto mb-4 animate-pulse object-contain"
             />
             <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-gradient-to-r from-white to-[#f4a261] bg-clip-text text-transparent">
-              Falcons Cricket Club
+              FALCONS CRICKET CLUB
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 mb-6">
-              Kanjirappally, Thrissur • Established 2010
+              Kanjirappally, Kottayam, Established 2022 <br></br>
+
+                      Reg no. KTM/TC/183/2023
+              
+
+
             </p>
             <div className="flex items-center justify-center text-[#f4a261]">
               <MapPin className="h-5 w-5 mr-2" />
@@ -112,9 +118,9 @@ const Home: React.FC = () => {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-6">Our Mission</h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              To nurture Kerala's cricket talent through professional coaching and facilities. 
-              We promote sportsmanship and discipline while competing in local tournaments 
-              across Thrissur district. Our goal is to produce players for Kerala state teams.
+              To nurture Kerala's cricket talent through professional coaching and top-class facilities.
+              We promote sportsmanship and discipline while actively competing in tournaments across the state.
+              Our goal is to inspire and engage the next generation by promoting cricket among youngsters and creating a strong foundation for their growth in the sport.
             </p>
           </div>
 

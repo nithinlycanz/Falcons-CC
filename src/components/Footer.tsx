@@ -18,7 +18,9 @@ const Footer: React.FC = () => {
               <span className="text-white font-bold text-xl">Falcons CC</span>
             </div>
             <p className="text-gray-300 mb-4">
-              Kanjirappally's premier cricket club nurturing talent since 2010. Join our journey to cricket excellence.
+              Kanjirappally, Kottayam,<br /> Established 2022 <br />
+
+                      Reg no. KTM/TC/183/2023.
             </p>
             <div className="flex space-x-4">
               {[
@@ -58,7 +60,7 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="text-white font-semibold mb-4">Current Tournament</h3>
             <ul className="space-y-2 text-gray-300">
-              <li>Kanjirappally Premier League 2024</li>
+              <li>KCA D Division League Champions 2024</li>
               <li>Position: 1st</li>
               <li>Next Match: 15 Jan 2025</li>
               <li>vs Thrissur Tigers</li>
