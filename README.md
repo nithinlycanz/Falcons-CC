@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🏏 Falcons Cricket Club Website
 
 A comprehensive cricket club management website built with React, TypeScript, and Tailwind CSS featuring IPL-style design and complete club management functionality.
@@ -246,11 +246,6 @@ To convert this to a complete MERN stack application:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Support
-
-For support and questions:
-- Email: info@falconscc.com
-- Phone: +1 (555) 123-4567
 
 ---
 
