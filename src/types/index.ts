@@ -1,14 +1,21 @@
 export interface Player {
   id: string;
   name: string;
+  role: 'batsman' | 'bowler' | 'all-rounder' | 'wicket-keeper';
+  team?: string;
   image: string;
-  role: 'batsman' | 'bowler' | 'all-rounder';
   runs: number;
   wickets: number;
-  strikeRate: number;
-  economy: number;
   matches: number;
+  strikeRate: number;
   average?: number;
+  economy?: number;
+  // Add fielding stats
+  catches?: number;
+  runOuts?: number;
+  stumpings?: number;
+  // For MVP calculation
+  mvpPoints?: number;
 }
 
 export interface Match {

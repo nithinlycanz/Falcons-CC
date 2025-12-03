@@ -22,7 +22,7 @@ const Navbar: React.FC<NavbarProps> = ({ currentSection, onSectionChange }) => {
   const navItems = [
     { id: 'home', label: 'Home' },
     { id: 'matches', label: 'Matches' },
-    { id: 'players', label: 'Players' },
+    { id: 'players', label: 'Leaderboard' }, // CHANGED FROM 'Players' TO 'Leaderboard'
     { id: 'tournament', label: 'Tournament' },
     { id: 'sponsors', label: 'Sponsors' },
     { id: 'admin', label: 'Admin' }
